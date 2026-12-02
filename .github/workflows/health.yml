@@ -4,10 +4,6 @@ name: API health check
 # published site: it fails loudly if the JSON stops matching what the app expects, if the
 # data goes stale, or if a country's posts file disappears.
 on:
-  schedule:
-    # The posts workflow now runs every 15 minutes; checking hourly is enough and keeps the
-    # Actions list readable.
-    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
